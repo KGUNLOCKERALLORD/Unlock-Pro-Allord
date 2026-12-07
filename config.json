@@ -1,0 +1,26 @@
+{
+  "app_info": {
+    "tool_name": "UNLOCK PRO ALLORD",
+    "developer": "KG UNLOCKER ALLORD",
+    "version": "1.0.0",
+    "force_update": false,
+    "update_url": "https://t.me/kgunlockerallord",
+    "maintenance_mode": false,
+    "maintenance_message": "جاري تحديث السيرفر وإضافة حمايات جديدة لأداة UNLOCK PRO ALLORD!"
+  },
+  "access_control": {
+    "show_welcome_popup": true,
+    "welcome_title": "مرحباً بك في أداة UNLOCK PRO ALLORD V1.0",
+    "welcome_message": "تطوير: KG UNLOCKER ALLORD\nالأداة مجانية بالكامل لدعم جميع الفنيين.\nيرجى الاشتراك بجميع القنوات والصفحات لدعمنا لنشر المزيد إن شاء الله!",
+    "auto_open_tiktok_on_start": true,
+    "tiktok_redirect_url": "https://tiktok.com"
+  },
+  "social_and_support": {
+    "whatsapp_number": "+96179107838",
+    "whatsapp_link": "https://wa.me",
+    "tiktok": "https://tiktok.com",
+    "telegram": "https://t.me/kgunlockerallord",
+    "youtube": "https://www.youtube.com/@KgunlockerAllord",
+    "facebook": "https://www.facebook.com/share/1EzhYt1Q7e/"
+  }
+}
